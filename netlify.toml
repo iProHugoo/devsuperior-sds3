@@ -1,0 +1,3 @@
+# Projeto fora do ar: não publicar a cada envio.
+[build]
+  ignore = "exit 0"
